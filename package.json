@@ -1,0 +1,28 @@
+{
+  "name": "runway-agent-cfo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:env": "node scripts/check-env.mjs",
+    "compile:contracts": "node scripts/compile-contracts.mjs",
+    "export:abi": "node scripts/export-abi.mjs",
+    "deploy:registry": "node scripts/deploy-registry.mjs",
+    "deploy:mantle": "node scripts/deploy-registry.mjs",
+    "demo:flow": "node scripts/write-demo-flow.mjs",
+    "demo:write-chain": "node scripts/write-demo-flow.mjs",
+    "demo:verify": "node scripts/verify-demo-flow.mjs",
+    "demo:verify-chain": "node scripts/verify-demo-flow.mjs",
+    "phase3:write": "node scripts/write-phase3-flow.mjs",
+    "phase3:verify": "node scripts/verify-phase3-flow.mjs",
+    "dev:frontend": "npm --prefix src/frontend run dev",
+    "build:frontend": "npm --prefix src/frontend run build"
+  },
+  "devDependencies": {
+    "solc": "^0.8.30"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "viem": "^2.51.3"
+  }
+}

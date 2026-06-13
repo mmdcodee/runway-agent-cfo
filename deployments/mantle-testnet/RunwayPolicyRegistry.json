@@ -1,0 +1,9 @@
+{
+  "network": "mantle-testnet",
+  "chainId": 5003,
+  "address": "0xa303d2a671f5c453150b27dc1d88d6454cc9e132",
+  "deployer": "0x5efD252c2f151Da3593Bac37E68f4cB32095E682",
+  "transactionHash": "0x409ba9f83522ba608eb33617b9b3cc24494c153ed85a841bb29b8ceb6d15cd9d",
+  "deployedAt": "2026-06-02T13:49:06.924Z",
+  "explorerUrl": "https://explorer.testnet.mantle.xyz/address/0xa303d2a671f5c453150b27dc1d88d6454cc9e132"
+}

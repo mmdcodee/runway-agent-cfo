@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "phase2.evidence.v1",
+  "agent": {
+    "name": "Runway Agent CFO",
+    "version": "0.1.0",
+    "track": "Agentic Wallets & Economy"
+  },
+  "scenario": {
+    "scenario_id": "ai_team_runway_1500",
+    "name": "Three-person AI team with monthly compute budget",
+    "team_type": "AI builder team",
+    "runway_target_months": 12.0,
+    "monthly_expenses": [
+      {
+        "name": "OpenAI API",
+        "monthly_usd": 800.0
+      },
+      {
+        "name": "GPU rental",
+        "monthly_usd": 500.0
+      },
+      {
+        "name": "Hosting and observability",
+        "monthly_usd": 200.0
+      }
+    ],
+    "treasury": [
+      {
+        "symbol": "USDC",
+        "amount": 9500.0,
+        "usd_value": 9500.0,
+        "category": "operating"
+      },
+      {
+        "symbol": "MNT",
+        "amount": 5000.0,
+        "usd_value": 4900.0,
+        "category": "ecosystem"
+      }
+    ],
+    "policy": {
+      "max_single_action_usd": 2500.0,
+      "manual_approval_threshold_usd": 1000.0,
+      "min_operating_reserve_months": 6.0,
+      "max_slippage_bps": 50,
+      "allowed_assets": [
+        "USDC",
+        "MNT",
+        "mETH"
+      ]
+    }
+  },
+  "decision": {
+    "recommendedAction": "Dry-run a policy-limited treasury rebalance for $1,080.00; require human confirmation before execution.",
+    "actionAmountUsd": 1080.0,
+    "executionMode": "require_confirmation",
+    "riskScore": 40
+  },
+  "toolTrace": [
+    {
+      "tool_name": "byreal.wallet.balance_check",
+      "purpose": "Read current treasury assets before planning.",
+      "request": {
+        "symbols": [
+          "USDC",
+          "MNT"
+        ]
+      },
+      "response": {
+        "total_usd": 14400.0,
+        "asset_count": 2
+      },
+      "decision_impact": "Confirms the treasury can support a runway calculation."
+    },
+    {
+      "tool_name": "byreal.pool.lookup",
+      "purpose": "Find policy-allowed liquidity routes for idle treasury.",
+      "request": {
+        "allowed_assets": [
+          "USDC",
+          "MNT",
+          "mETH"
+        ],
+        "max_slippage_bps": 50
+      },
+      "response": {
+        "candidate_routes": [
+          "USDC/mETH",
+          "USDC/MNT"
+        ],
+        "policy_compatible": true
+      },
+      "decision_impact": "Limits recommendations to assets allowed by the user policy."
+    },
+    {
+      "tool_name": "byreal.swap.dry_run",
+      "purpose": "Preview the proposed action before any on-chain execution.",
+      "request": {
+        "notional_usd": 1080.0,
+        "mode": "preview_only"
+      },
+      "response": {
+        "expected_slippage_bps": 18,
+        "estimated_output_usd": 1078.06,
+        "dry_run_success": true
+      },
+      "decision_impact": "Allows the policy judge to require confirmation or block unsafe actions."
+    }
+  ],
+  "benchmark": {
+    "predicted_score": 78,
+    "confidence_score": 72,
+    "benchmark_type": "runway_safety",
+    "savings_estimate_bps": 120
+  }
+}

@@ -1,0 +1,21 @@
+[project]
+name = "runway-agent-cfo"
+version = "0.1.0"
+description = "AI treasury agent foundation for the Mantle Turing Test Hackathon 2026."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src/agent"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src/agent", "tests"]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "ai_team_runway_1500",
+  "name": "Three-person AI team with monthly compute budget",
+  "team_type": "AI builder team",
+  "runway_target_months": 12,
+  "monthly_expenses": [
+    {
+      "name": "OpenAI API",
+      "monthly_usd": 800
+    },
+    {
+      "name": "GPU rental",
+      "monthly_usd": 500
+    },
+    {
+      "name": "Hosting and observability",
+      "monthly_usd": 200
+    }
+  ],
+  "treasury": [
+    {
+      "symbol": "USDC",
+      "amount": 9500,
+      "usd_value": 9500,
+      "category": "operating"
+    },
+    {
+      "symbol": "MNT",
+      "amount": 5000,
+      "usd_value": 4900,
+      "category": "ecosystem"
+    }
+  ],
+  "policy": {
+    "max_single_action_usd": 2500,
+    "manual_approval_threshold_usd": 1000,
+    "min_operating_reserve_months": 6,
+    "max_slippage_bps": 50,
+    "allowed_assets": ["USDC", "MNT", "mETH"]
+  }
+}

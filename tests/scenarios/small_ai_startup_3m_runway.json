@@ -1,0 +1,41 @@
+{
+  "scenario_id": "small_ai_startup_3m_runway",
+  "name": "Small AI startup with three months of runway pressure",
+  "team_type": "Small AI startup",
+  "runway_target_months": 6,
+  "monthly_expenses": [
+    {
+      "name": "Inference API",
+      "monthly_usd": 1800
+    },
+    {
+      "name": "GPU training jobs",
+      "monthly_usd": 2600
+    },
+    {
+      "name": "Data services",
+      "monthly_usd": 700
+    }
+  ],
+  "treasury": [
+    {
+      "symbol": "USDC",
+      "amount": 10500,
+      "usd_value": 10500,
+      "category": "operating"
+    },
+    {
+      "symbol": "mETH",
+      "amount": 2.1,
+      "usd_value": 7600,
+      "category": "reserve"
+    }
+  ],
+  "policy": {
+    "max_single_action_usd": 1800,
+    "manual_approval_threshold_usd": 900,
+    "min_operating_reserve_months": 3,
+    "max_slippage_bps": 35,
+    "allowed_assets": ["USDC", "mETH"]
+  }
+}

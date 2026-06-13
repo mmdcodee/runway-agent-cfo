@@ -1,0 +1,22 @@
+{
+  "contractAddress": "0xa303d2a671f5c453150b27dc1d88d6454cc9e132",
+  "evidencePath": "examples/evidence/ai_team_runway_1500.json",
+  "agentId": "1",
+  "intentId": "1",
+  "decisionId": "1",
+  "benchmarkId": "1",
+  "transactions": {
+    "registerAgent": "0xa49fb03e18bae6d713e59abd56beb539468a68bded1598bc6cf87119b2f32ed5",
+    "createIntent": "0x7e35de30849404fd8acf0457f187650fd12d6d0e9e3b52c4217f041c7b108e94",
+    "recordDecision": "0x25ac1ea2de4faf5588ab427cfd184c2a5e3cf034133b14515aa2bf0a898f4a64",
+    "recordBenchmark": "0xd65fd923fabd512e16cd6dcddc480ca8bf509557965939ec72af1471c7310a1b"
+  },
+  "hashes": {
+    "metadataHash": "0x22d600996a2a4ad34bdacf9af8b65c13908a47819c65ce2279f2f5e32a4262e1",
+    "goalHash": "0x5fc5727a0907a99630421c7979b753f1cb1e8936fc93f0141115e165a4570fc7",
+    "policyHash": "0x0e3657b339917061b5d1279ba0b55815902cc400ff1f09d209782d10a0ae24c3",
+    "decisionHash": "0x24f33458010d4dfc83f85edc014f576a6e8b370d56ad8689ddee233a18d9e2c5",
+    "toolTraceHash": "0x1ec6877e499bcffcd7a30b3725b9bbcd03a5733a468085a11eee2fb45f579bf8"
+  },
+  "explorerBaseUrl": "https://explorer.testnet.mantle.xyz"
+}

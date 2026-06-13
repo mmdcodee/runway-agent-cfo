@@ -1,0 +1,35 @@
+{
+  "scenario_id": "hackathon_team_grant_5000",
+  "name": "Hackathon team managing a 5000 USD grant",
+  "team_type": "Hackathon team",
+  "runway_target_months": 4,
+  "monthly_expenses": [
+    {
+      "name": "API credits",
+      "monthly_usd": 600
+    },
+    {
+      "name": "Cloud deployment",
+      "monthly_usd": 300
+    },
+    {
+      "name": "Demo operations",
+      "monthly_usd": 150
+    }
+  ],
+  "treasury": [
+    {
+      "symbol": "USDC",
+      "amount": 5000,
+      "usd_value": 5000,
+      "category": "grant"
+    }
+  ],
+  "policy": {
+    "max_single_action_usd": 1200,
+    "manual_approval_threshold_usd": 750,
+    "min_operating_reserve_months": 3,
+    "max_slippage_bps": 40,
+    "allowed_assets": ["USDC", "MNT"]
+  }
+}
